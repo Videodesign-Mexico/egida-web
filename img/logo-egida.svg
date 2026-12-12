@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" width="420" height="110">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6a956"/><stop offset="1" stop-color="#9c7128"/></linearGradient></defs>
+  <path d="M48 8 L86 20 V52 C86 78 68 94 48 102 C28 94 10 78 10 52 V20 Z" fill="#0f1b2d"/>
+  <path d="M48 18 L77 27 V52 C77 72 64 85 48 92 C32 85 19 72 19 52 V27 Z" fill="none" stroke="url(#g)" stroke-width="3.5"/>
+  <path d="M34 40 H62 M34 54 H56 M34 68 H62 M34 40 V68" stroke="url(#g)" stroke-width="6" stroke-linecap="square" fill="none"/>
+  <text x="104" y="62" font-family="Helvetica Neue, Helvetica, Arial" font-size="50" font-weight="700" letter-spacing="9" fill="#0f1b2d">ÉGIDA</text>
+  <text x="107" y="92" font-family="Helvetica Neue, Helvetica, Arial" font-size="17" font-weight="500" letter-spacing="8.2" fill="#9c7128">INGENIERÍA</text>
+</svg>

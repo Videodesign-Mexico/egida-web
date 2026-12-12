@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ÉGIDA Ingeniería · Blindaje Digital</title><meta name="description" content="Escaneo, impresión 3D y video para talleres de blindaje automotriz. Plantillas, refacciones a la medida y expedientes digitales para tu próximo modelo.">
+<meta property="og:type" content="website"><meta property="og:title" content="ÉGIDA Ingeniería · Blindaje Digital"><meta property="og:description" content="Escaneo, impresión 3D y video para talleres de blindaje automotriz. Plantillas, refacciones a la medida y expedientes digitales para tu próximo modelo."><meta property="og:image" content="https://egidaingenieria.com/img/12_salida.jpg"><meta property="og:locale" content="es_MX">
+<link rel="icon" href="img/logo-egida.svg" type="image/svg+xml"><style>*{box-sizing:border-box}
+html{scroll-behavior:smooth;color-scheme:dark}
+body{margin:0;background:#070b12;color:#f6f4ef;font:17px/1.55 "Helvetica Neue",Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible,video:focus-visible{outline:3px solid #e2b866;outline-offset:5px}
+img,video{display:block;max-width:100%}
+.logo{width:165px;height:auto;filter:brightness(0) invert(1)}
+.wrap{width:min(88%,1280px);margin:auto}
+.gold,.tag{color:#e2b866}
+.tag,figcaption small{display:block;font-size:.73rem;font-weight:700;text-transform:uppercase;letter-spacing:.16em}
+.tag{margin:0 0 18px}
+.tag:before{content:"";display:inline-block;width:30px;height:1px;background:#d6a956;vertical-align:middle;margin-right:13px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.03;letter-spacing:-.045em}
+h2{font-size:clamp(2.45rem,5vw,5rem);max-width:17ch}
+h3{font-size:clamp(1.45rem,2.5vw,2.35rem)}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:14px;background:#e2b866;color:#101722;padding:14px 24px;border:1px solid #e2b866;font-weight:700;font-size:.94rem;border-radius:3px}
+.button:hover{background:#f0cc85}
+.button.alt{background:#070b12b8;border-color:#a19c91;color:white}
+.alt:before{content:"";border-left:9px solid #e2b866;border-block:6px solid transparent}
+.skip{position:absolute;z-index:5;left:1rem;top:-6rem;background:#fff;color:#070b12;padding:10px}
+.skip:focus{top:1rem}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;isolation:isolate;position:relative;background:#0f1b2d}
+.hero>img,.hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero:after{content:"";z-index:-1;background:linear-gradient(90deg,#050a12e8,transparent 82%),linear-gradient(0deg,#070b12ed,transparent 60%,#070b12c9)}
+header{padding:23px 0;border-bottom:1px solid #ffffff40}
+header .wrap,nav,.actions,.foot{display:flex;align-items:center}
+header .wrap,.foot{justify-content:space-between}
+nav{gap:32px;font-size:.86rem;font-weight:600}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero-copy{padding-block:clamp(100px,18vh,210px) 9vh;margin-block:auto 0}
+.hero h1{font-size:clamp(4.7rem,9vw,9rem);font-weight:650;line-height:.9;letter-spacing:-.07em}
+.hero h1 span{display:block}
+.intro{max-width:47ch;margin-top:24px;color:#f1f0ed;font-size:clamp(1rem,1.45vw,1.28rem)}
+.actions{gap:12px;flex-wrap:wrap;margin-top:28px}
+.section{padding:clamp(64px,8vw,122px) 0}
+.split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%}
+.split img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.bodycopy,.service p{color:#c4cad2;margin-top:20px;max-width:52ch}
+.navy{background:#0f1b2d}
+.services,.catalog{display:grid;gap:40px 24px;margin-top:42px}
+.services{grid-template-columns:repeat(2,1fr)}
+.service img,.catalog img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.service h3{margin-top:22px}
+.service p{margin-top:10px}
+.film{background:#0a101b}
+.film video{width:100%;margin-top:36px;background:#000;aspect-ratio:16/9}
+.catalog{grid-template-columns:repeat(3,1fr)}
+figcaption{padding:15px 0;font-size:1.17rem;font-weight:600;line-height:1.3}
+figcaption small{color:#e2b866;margin-bottom:9px}
+.lines{list-style:none;margin:0;padding:0}
+.lines li{padding:15px 0;border-bottom:1px solid #526075}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;list-style:none;counter-reset:step;padding:0;margin:44px 0}
+.steps li{counter-increment:step;border-top:1px solid #665735;padding:18px 0;font-size:1.18rem}
+.steps li:before{display:block;content:counter(step,decimal-leading-zero);color:#e2b866;font-size:.88rem;margin-bottom:14px}
+.notice{color:#d5dae1;border-left:2px solid #b8893b;padding-left:18px;max-width:78ch}
+.contact{border-top:1px solid #4f493d;background:linear-gradient(115deg,#142337,#070b12)}
+.email{display:inline-block;color:#e2b866;margin-top:26px;text-decoration:underline;text-underline-offset:6px;overflow-wrap:anywhere}
+footer{padding:45px 0;color:#bfc6cf;font-size:.84rem}
+.foot{gap:20px;margin-bottom:26px}
+.foot p{color:#f6f4ef;font-size:1.1rem}
+footer small{display:block;margin-top:7px}
+.seen{animation:enter .6s ease-out both}
+@keyframes enter{from{opacity:.65;transform:translateY(12px)}
+to{opacity:1;transform:none}
+}
+@media(max-width:720px){.wrap{width:89%}
+header{padding:17px 0}
+.logo{width:130px}
+nav{gap:14px;font-size:.8rem}
+nav a:first-child{display:none}
+.hero>img{object-position:62% center}
+.hero:after{background:linear-gradient(0deg,#070b12 2%,#070b12ed 20%,#070b1270 55%,transparent 77%,#070b12cc)}
+.hero-copy{padding:140px 0 46px}
+.hero h1{font-size:clamp(4rem,16vw,6.5rem)}
+.split,.services{grid-template-columns:1fr;gap:30px}
+.catalog,.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}
+.catalog img{aspect-ratio:4/3}
+figcaption{font-size:1rem}
+figcaption small{font-size:.65rem}
+.foot{align-items:flex-start;flex-direction:column}
+.button{padding:12px 18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+.seen{animation:none}
+}
+</style></head>
+<body><a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="hero" id="inicio"><img src="img/12_salida.jpg" alt="Camioneta con los faros encendidos a la salida del taller" fetchpriority="high">
+<header><div class="wrap"><a href="#inicio"><img class="logo" src="img/logo-egida.svg" width="420" height="110" alt="ÉGIDA Ingeniería" loading="lazy"></a><nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="#catalogo">Catálogo</a><a href="#contacto">Contacto</a></nav></div></header>
+<div class="wrap hero-copy" id="contenido"><p class="tag">Ingeniería para talleres de blindaje</p><h1>Blindaje <span class="gold">Digital</span></h1><p class="intro">Escaneo, impresión 3D y video para que tu taller blinde cualquier modelo más rápido, con acabados que no se notan.</p><div class="actions"><a class="button" href="mailto:contacto@egidaingenieria.com?subject=Blindaje%20Digital">Escríbenos <span aria-hidden="true">↗</span></a><a class="button alt" href="#video">Ver video</a></div></div></div>
+<main><section class="section wrap split"><div><p class="tag">El problema</p><h2>Cada modelo nuevo exige otra plantilla.</h2><p class="bodycopy">Una plantilla que no coincide obliga a repetir el corte. Una calza mal ajustada complica la instalación del vidrio. Y si se rompe un clip al desarmar, la agencia puede tardar semanas en surtirlo mientras la unidad ocupa espacio en tu taller.</p></div><img loading="lazy" src="img/03_chispas.jpg" alt="Chispas durante el trabajo de corte en el taller"></section>
+<section class="section navy" id="servicios"><div class="wrap"><p class="tag">Servicios</p><h2>Del escaneo al acabado final.</h2><div class="services">
+<article class="service"><img loading="lazy" src="img/09_plantilla.jpg" alt="Plantilla para reproducir el contorno de una pieza"><h3>Modelo listo en 48 horas</h3><p>Digitalizamos la geometría del auto y te entregamos las plantillas para que tu equipo empiece el corte.</p></article>
+<article class="service"><img loading="lazy" src="img/08_ajuste.jpg" alt="Ajuste de una pieza de vestidura en el auto"><h3>Blindaje invisible</h3><p>Fabricamos piezas con textura y color de fábrica para que el acabado conserve la apariencia original.</p></article>
+<article class="service"><img loading="lazy" src="img/10_qr.jpg" alt="Consulta del expediente digital mediante un código QR"><h3>Expediente con QR y realidad aumentada</h3><p>Muéstrale a tu cliente qué hay detrás de las vestiduras. Reúne las imágenes de cada panel y el video de su unidad en un expediente.</p></article>
+<article class="service"><img loading="lazy" src="img/11_refaccion.jpg" alt="Refacción fabricada a la medida del modelo"><h3>Refacción en 24 horas</h3><p>Reproducimos clips, tapas y soportes para que una pieza pequeña no detenga el rearmado.</p></article>
+</div></div></section>
+<section class="section film" id="video"><div class="wrap"><p class="tag">Video</p><h2>Blindaje Digital en el taller</h2><video controls playsinline preload="none" poster="video/poster.jpg" aria-label="Blindaje Digital en el taller"><source src="video/egida.mp4" type="video/mp4"><a href="video/egida.mp4">Abrir el video</a></video></div></section>
+<section class="section wrap" id="catalogo"><p class="tag">Catálogo</p><h2>Todo lo que fabricamos</h2><div class="catalog">
+<figure><img src="img/p01_desarme.jpg" loading="lazy" alt="Palancas y protectores a la medida"><figcaption><small>Recepción y desarme</small>Palancas y protectores a la medida</figcaption></figure>
+<figure><img src="img/p02_plantillas.jpg" loading="lazy" alt="Plantillas físicas y archivos DXF"><figcaption><small>Plantillas y corte</small>Plantillas físicas y archivos DXF</figcaption></figure>
+<figure><img src="img/p03_vidrio.jpg" loading="lazy" alt="Escantillones y calzas para centrar el vidrio"><figcaption><small>Vidrio</small>Escantillones y calzas para centrar el vidrio</figcaption></figure>
+<figure><img src="img/p04_molduras.jpg" loading="lazy" alt="Molduras y marcos para vidrio grueso"><figcaption><small>Vidrio</small>Molduras y marcos para vidrio grueso</figcaption></figure>
+<figure><img src="img/p05_clips.jpg" loading="lazy" alt="Clips, broches y tapas de cada modelo"><figcaption><small>Rearmado</small>Clips, broches y tapas de cada modelo</figcaption></figure>
+<figure><img src="img/p06_antirruido.jpg" loading="lazy" alt="Espaciadores y antirruidos"><figcaption><small>Rearmado</small>Espaciadores y antirruidos</figcaption></figure>
+<figure><img src="img/p07_gps.jpg" loading="lazy" alt="Cajas ocultas para GPS y botón de pánico"><figcaption><small>Seguridad</small>Cajas ocultas para GPS y botón de pánico</figcaption></figure>
+<figure><img src="img/p08_calaveras.jpg" loading="lazy" alt="Kit antirrobo de calaveras"><figcaption><small>Seguridad</small>Kit antirrobo de calaveras</figcaption></figure>
+<figure><img src="img/p09_placa.jpg" loading="lazy" alt="Placas grabadas y organizadores"><figcaption><small>Posventa</small>Placas grabadas y organizadores</figcaption></figure>
+</div></section>
+<section class="section navy"><div class="wrap split"><h2>Lo que gana tu taller</h2><ul class="lines"><li>Menos horas por unidad</li><li>Menos desperdicio de acero y aramida</li><li>Refacciones sin esperar a la agencia</li><li>Cero inversión en equipo</li><li>Garantía con evidencia de cada panel</li><li>Más ventas: expediente, realidad aumentada y video</li></ul></div></section>
+<section class="section wrap"><h2>Cómo trabajamos</h2><ol class="steps"><li>Visita al taller</li><li>Digitalizamos el modelo</li><li>Fabricamos y probamos en el auto</li><li>Entregamos y queda en tu biblioteca</li></ol><aside class="notice">No fabricamos nada balístico ni estructural: solo plantillas, guías, vestiduras, soportes y accesorios. La certificación del blindaje sigue siendo del taller.</aside></section>
+<section class="section contact" id="contacto"><div class="wrap"><p class="tag">Contacto</p><h2>Platiquemos de tu próximo modelo</h2><a class="email" href="mailto:contacto@egidaingenieria.com?subject=Blindaje%20Digital">contacto@egidaingenieria.com</a></div></section></main>
+<footer class="wrap"><div class="foot"><a href="#inicio"><img class="logo" src="img/logo-egida.svg" width="420" height="110" alt="ÉGIDA Ingeniería" loading="lazy"></a><p>Blindaje que no se nota. Ingeniería que sí.</p></div><p>ÉGIDA Ingeniería es un nombre comercial de Comercializadora Everything You Can Think Of, S.A. · Ciudad de México</p><small>Hecho con IA. Protagonizado por personas. Creado en México.</small></footer>
+<script>
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('seen');
+        observer.unobserve(entry.target);
+      }
+    }
+  });
+  document.querySelectorAll('.service, figure, .steps li').forEach(item => observer.observe(item));
+}
+</script></body></html>
