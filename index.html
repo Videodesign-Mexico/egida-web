@@ -99,12 +99,37 @@ figcaption small{font-size:.65rem}
 .choice:hover{background:#142034}
 .choice.active{box-shadow:inset 0 3px 0 #e2b866}
 @media(max-width:720px){.choose-grid{grid-template-columns:1fr}.choice{border-right:1px solid #2a3546;border-bottom:1px solid #2a3546}}
+.choose-grid{grid-template-columns:repeat(3,1fr)}
+.promise{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-block:1px solid #2a3546;background:#0b1320}
+.promise div{padding:26px 22px;border-left:1px solid #2a3546}
+.promise div:last-child{border-right:1px solid #2a3546}
+.promise strong{display:block;font-size:clamp(1.25rem,1.9vw,1.7rem);letter-spacing:-.03em;line-height:1.1;margin-bottom:8px}
+.promise span{color:#c4cad2;font-size:.92rem}
+.promise b{color:#e2b866}
+.apps{width:100%;border-collapse:collapse;margin-top:38px;font-size:1rem}
+.apps th,.apps td{text-align:left;padding:14px 12px;border-bottom:1px solid #2f3b4d;vertical-align:top}
+.apps th{color:#e2b866;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.apps td:first-child{font-weight:700}
+.apps td:last-child{color:#c4cad2}
+.case{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;list-style:none;padding:0;counter-reset:c}
+.case li{counter-increment:c}
+.case img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.case p{margin-top:12px;color:#c4cad2}
+.case strong{display:block;color:#f6f4ef;margin-bottom:4px}
+.case strong:before{content:counter(c,decimal-leading-zero)" ";color:#e2b866}
+.small{color:#9aa4b1;font-size:.85rem;margin-top:16px}
+.guide{display:grid;grid-template-columns:1.2fr 1fr;gap:6%;align-items:center}
+.wa{background:#25d366;border-color:#25d366;color:#06210f}
+.wa:hover{background:#4be383}
+@media(max-width:900px){.promise,.case{grid-template-columns:repeat(2,1fr)}.guide{grid-template-columns:1fr;gap:30px}.apps th:nth-child(3),.apps td:nth-child(3){display:none}}
+@media(max-width:720px){.choose-grid{grid-template-columns:1fr}.promise div{border-right:1px solid #2a3546;border-bottom:1px solid #2a3546}}
 </style></head>
 <body><a class="skip" href="#contenido">Saltar al contenido</a>
 <div class="hero" id="inicio"><img src="img/12_salida.jpg" alt="Camioneta con los faros encendidos a la salida del taller" fetchpriority="high">
-<header><div class="wrap"><a href="#inicio"><img class="logo" src="img/logo-egida.svg" width="420" height="110" alt="ÉGIDA Ingeniería" loading="lazy"></a><nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="/catalogo/">Catálogo</a><a href="/talleres/">Talleres</a><a href="#contacto">Contacto</a></nav></div></header>
-<div class="wrap hero-copy" id="contenido"><p class="tag">Ingeniería para talleres de blindaje</p><h1>Blindaje <span class="gold">Digital</span></h1><p class="intro">Escaneo, impresión 3D y video para que tu taller blinde cualquier modelo más rápido, con acabados que no se notan.</p><div class="actions"><a class="button" href="mailto:contacto@egidaingenieria.com?subject=Blindaje%20Digital">Escríbenos <span aria-hidden="true">↗</span></a><a class="button alt" href="#video">Ver video</a></div></div></div>
-<main><section class="choose" aria-label="Elige tu tipo de taller"><div class="wrap choose-grid"><a class="choice active" href="#servicios"><small>Talleres de blindaje</small><strong>Blindaje Digital</strong><span>Plantillas, vidrio, vestiduras y expediente con QR</span></a><a class="choice" href="/talleres/"><small>Talleres mecánicos y de hojalatería</small><strong>Refacción al día</strong><span>La pieza que ya no se surte, fabricada a la medida <b aria-hidden="true">→</b></span></a></div></section>
+<header><div class="wrap"><a href="#inicio"><img class="logo" src="img/logo-egida.svg" width="420" height="110" alt="ÉGIDA Ingeniería" loading="lazy"></a><nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="/catalogo/">Catálogo</a><a href="/talleres/">Talleres</a><a href="/camionetas/">Camionetas</a><a href="#contacto">Contacto</a></nav></div></header>
+<div class="wrap hero-copy" id="contenido"><p class="tag">Ingeniería para talleres de blindaje</p><h1>Blindaje <span class="gold">Digital</span></h1><p class="intro">Escaneo, impresión 3D y video para que tu taller blinde cualquier modelo más rápido, con acabados que no se notan.</p><div class="actions"><a class="button" href="mailto:contacto@egidaingenieria.com?subject=Blindaje%20Digital">Escríbenos <span aria-hidden="true">↗</span></a><a class="button wa" data-wa="Hola ÉGIDA, quiero cotizar una pieza. Te mando foto." href="mailto:contacto@egidaingenieria.com?subject=Cotizar%20con%20foto">Cotiza con una foto</a><a class="button alt" href="#video">Ver video</a></div></div></div>
+<main><section class="choose" aria-label="Elige tu tipo de taller"><div class="wrap choose-grid"><a class="choice active" href="#servicios"><small>Talleres de blindaje</small><strong>Blindaje Digital</strong><span>Plantillas, vidrio, vestiduras y expediente con QR</span></a><a class="choice" href="/talleres/"><small>Talleres mecánicos y de hojalatería</small><strong>Refacción al día</strong><span>La pieza que ya no se surte, fabricada a la medida <b aria-hidden="true">→</b></span></a><a class="choice" href="/camionetas/"><small>Dueños de camioneta</small><strong>Tu pieza, otra vez</strong><span>Expedition, Tahoe, Suburban y F-150 <b aria-hidden="true">→</b></span></a></div></section>
+<section class="promise wrap" aria-label="Precio, tiempo y garantía"><div><strong>Desde <b>$650</b> + IVA</strong><span>Clip, tapa o broche diseñado, impreso y probado. Entrega en 48 horas.</span></div><div><strong>A pedido, sin almacén</strong><span>Cada modelo queda en nuestra biblioteca: la siguiente pieza sale desde 24 horas.</span></div><div><strong>Garantía de ajuste</strong><span>Si la pieza no entra, la rehacemos sin costo.</span></div><div><strong>Cotiza con una foto</strong><span>Mándanos 2 o 3 fotos con una moneda o un vernier al lado.</span></div></section>
 <section class="section wrap split"><div><p class="tag">El problema</p><h2>Cada modelo nuevo exige otra plantilla.</h2><p class="bodycopy">Una plantilla que no coincide obliga a repetir el corte. Una calza mal ajustada complica la instalación del vidrio. Y si se rompe un clip al desarmar, la agencia puede tardar semanas en surtirlo mientras la unidad ocupa espacio en tu taller.</p></div><img loading="lazy" src="img/03_chispas.jpg" alt="Chispas durante el trabajo de corte en el taller"></section>
 <section class="section navy" id="servicios"><div class="wrap"><p class="tag">Servicios</p><h2>Del escaneo al acabado final.</h2><div class="services">
 <article class="service"><img loading="lazy" src="img/09_plantilla.jpg" alt="Plantilla para reproducir el contorno de una pieza"><h3>Modelo listo en 48 horas</h3><p>Digitalizamos la geometría del auto y te entregamos las plantillas para que tu equipo empiece el corte.</p></article>
@@ -112,6 +137,24 @@ figcaption small{font-size:.65rem}
 <article class="service"><img loading="lazy" src="img/10_qr.jpg" alt="Consulta del expediente digital mediante un código QR"><h3>Expediente con QR y realidad aumentada</h3><p>Muéstrale a tu cliente qué hay detrás de las vestiduras. Reúne las imágenes de cada panel y el video de su unidad en un expediente.</p></article>
 <article class="service"><img loading="lazy" src="img/11_refaccion.jpg" alt="Refacción fabricada a la medida del modelo"><h3>Refacción en 24 horas</h3><p>Reproducimos clips, tapas y soportes para que una pieza pequeña no detenga el rearmado.</p></article>
 </div></div></section>
+<section class="section wrap" id="aplicaciones"><p class="tag">Aplicaciones</p><h2>Cada pieza, con su material.</h2><p class="bodycopy">No usamos el mismo plástico para todo. Elegimos el material según dónde va la pieza: sol, calor, vibración o cajuela.</p>
+<table class="apps"><thead><tr><th>Pieza</th><th>Material</th><th>Por qué</th></tr></thead><tbody>
+<tr><td>Clips, grapas y broches de molduras</td><td>Nylon o PETG</td><td>Flexionan sin quebrarse al volver a montar.</td></tr>
+<tr><td>Rejillas y aletas de aire acondicionado</td><td>ASA</td><td>Aguanta el sol del tablero sin deformarse ni decolorarse.</td></tr>
+<tr><td>Molduras, tapas y embellecedores exteriores</td><td>ASA con textura</td><td>Resistente a los rayos UV y a la lluvia; textura parecida a la de fábrica.</td></tr>
+<tr><td>Soportes y orejas de calavera, bases de espejo</td><td>Nylon con fibra de carbono o ASA</td><td>Rígidos y resistentes a la vibración.</td></tr>
+<tr><td>Tapas de consola, portavasos y tapas de fusibles</td><td>ASA o PETG texturizado</td><td>Acabado mate como el interior original.</td></tr>
+<tr><td>Cajas ocultas para GPS y botón de pánico</td><td>PETG o ASA</td><td>Se hacen a la medida del hueco donde van escondidas.</td></tr>
+<tr><td>Plantillas, escantillones y calzas para blindaje</td><td>PETG</td><td>Estables y precisas para trazar y centrar.</td></tr>
+<tr><td>Kit antirrobo de calaveras</td><td>ASA + tornillería de seguridad</td><td>Cubiertas a la medida que impiden sacar la calavera en segundos.</td></tr>
+</tbody></table>
+<p class="small">No fabricamos piezas de seguridad ni estructurales: frenos, dirección, suspensión, bolsas de aire o cinturones. Las micas transparentes de calaveras y faros no se imprimen.</p></section>
+<section class="section navy" id="casos"><div class="wrap"><p class="tag">Así resolvemos una pieza</p><h2>De la pieza rota a la pieza puesta.</h2><ol class="case">
+<li><img loading="lazy" src="img/t05_foto.jpg" alt="Foto de un clip roto junto a un vernier"><p><strong>La pieza rota</strong>Nos mandas la foto o nos prestas la original.</p></li>
+<li><img loading="lazy" src="img/05_ipad.jpg" alt="Escaneo 3D de una pieza"><p><strong>Escaneo y medición</strong>Capturamos la forma exacta.</p></li>
+<li><img loading="lazy" src="img/07_impresora.jpg" alt="Pieza imprimiéndose en 3D"><p><strong>Modelo e impresión</strong>La diseñamos en computadora y la imprimimos en el material correcto.</p></li>
+<li><img loading="lazy" src="img/08_ajuste.jpg" alt="Pieza instalada en el auto"><p><strong>Pieza puesta</strong>La probamos en el auto. Si no entra, la rehacemos.</p></li>
+</ol><p class="small">Imágenes ilustrativas. Publicaremos aquí nuestros casos reales, con fotos del antes y el después, conforme los entreguemos.</p></div></section>
 <section class="section film" id="video"><div class="wrap"><p class="tag">Video</p><h2>Blindaje Digital en el taller</h2><video controls playsinline preload="none" poster="video/poster.jpg" aria-label="Blindaje Digital en el taller"><source src="video/egida.mp4" type="video/mp4"><a href="video/egida.mp4">Abrir el video</a></video></div></section>
 <section class="section wrap" id="catalogo"><p class="tag">Catálogo</p><h2>Todo lo que fabricamos</h2><div class="catalog">
 <a href="/catalogo/#desarme"><figure><img src="img/p01_desarme.jpg" loading="lazy" alt="Palancas y protectores a la medida"><figcaption><small>Recepción y desarme</small>Palancas y protectores a la medida</figcaption></figure></a>
@@ -126,9 +169,13 @@ figcaption small{font-size:.65rem}
 </div><div class="actions"><a class="button" href="/catalogo/">Ver catálogo completo</a></div></section>
 <section class="section navy"><div class="wrap split"><h2>Lo que gana tu taller</h2><ul class="lines"><li>Menos horas por unidad</li><li>Menos desperdicio de acero y aramida</li><li>Refacciones sin esperar a la agencia</li><li>Cero inversión en equipo</li><li>Garantía con evidencia de cada panel</li><li>Más ventas: expediente, realidad aumentada y video</li></ul></div></section>
 <section class="section wrap"><h2>Cómo trabajamos</h2><ol class="steps"><li>Visita al taller</li><li>Digitalizamos el modelo</li><li>Fabricamos y probamos en el auto</li><li>Entregamos y queda en tu biblioteca</li></ol><aside class="notice">No fabricamos nada balístico ni estructural: solo plantillas, guías, vestiduras, soportes y accesorios. La certificación del blindaje sigue siendo del taller.</aside></section>
-<section class="section contact" id="contacto"><div class="wrap"><p class="tag">Contacto</p><h2>Platiquemos de tu próximo modelo</h2><a class="email" href="mailto:contacto@egidaingenieria.com?subject=Blindaje%20Digital">contacto@egidaingenieria.com</a></div></section></main>
+<section class="section wrap guide" id="guia"><div><p class="tag">Guía gratis</p><h2>12 piezas de tu camioneta que ya no se consiguen.</h2><p class="bodycopy">Qué se rompe o se roban en Expedition, Tahoe, Suburban y F-150, por qué cuesta tanto reponerlo y cómo lo resolvemos. Déjanos tu correo y te la mandamos en PDF.</p><div class="actions"><a class="button" href="mailto:contacto@egidaingenieria.com?subject=Quiero%20la%20gu%C3%ADa%2012%20piezas&amp;body=Hola%2C%20m%C3%A1ndenme%20la%20gu%C3%ADa%20en%20PDF.%0AMi%20camioneta%20(marca%2C%20modelo%20y%20a%C3%B1o)%3A">Quiero la guía</a></div></div><img loading="lazy" src="img/p05_clips.jpg" alt="Clips y tapas de plástico para camioneta"></section>
+<section class="section contact" id="contacto"><div class="wrap"><p class="tag">Contacto</p><h2>Platiquemos de tu próximo modelo</h2><a class="email" href="mailto:contacto@egidaingenieria.com?subject=Blindaje%20Digital">contacto@egidaingenieria.com</a><div class="actions"><a class="button wa" data-wa="Hola ÉGIDA, quiero cotizar una pieza. Te mando foto." href="mailto:contacto@egidaingenieria.com?subject=Cotizar%20con%20foto">Cotiza con una foto</a></div></div></section></main>
 <footer class="wrap"><div class="foot"><a href="#inicio"><img class="logo" src="img/logo-egida.svg" width="420" height="110" alt="ÉGIDA Ingeniería" loading="lazy"></a><p>Blindaje que no se nota. Ingeniería que sí.</p></div><p>ÉGIDA Ingeniería es un nombre comercial de Comercializadora Everything You Can Think Of, S.A. · Ciudad de México</p><small>Hecho con IA. Protagonizado por personas. Creado en México.</small></footer>
 <script>
+/* Número de WhatsApp de ÉGIDA (solo dígitos con lada, ej. 5215512345678). Vacío = los botones abren correo. */
+const EGIDA_WA = '';
+if (EGIDA_WA) document.querySelectorAll('[data-wa]').forEach(a => { a.href = 'https://wa.me/' + EGIDA_WA + '?text=' + encodeURIComponent(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
@@ -138,6 +185,6 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
       }
     }
   });
-  document.querySelectorAll('.service, figure, .steps li').forEach(item => observer.observe(item));
+  document.querySelectorAll('.service, figure, .steps li, .case li').forEach(item => observer.observe(item));
 }
 </script></body></html>
