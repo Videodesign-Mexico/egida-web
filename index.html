@@ -88,12 +88,24 @@ figcaption small{font-size:.65rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 .seen{animation:none}
 }
+.choose{background:#0b1320;border-bottom:1px solid #2a3546}
+.choose-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.choice{display:flex;flex-direction:column;gap:6px;padding:28px 26px;border-left:1px solid #2a3546}
+.choice:last-child{border-right:1px solid #2a3546}
+.choice small{color:#e2b866;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.16em}
+.choice strong{font-size:clamp(1.35rem,2.2vw,2rem);letter-spacing:-.03em}
+.choice span{color:#c4cad2}
+.choice b{color:#e2b866}
+.choice:hover{background:#142034}
+.choice.active{box-shadow:inset 0 3px 0 #e2b866}
+@media(max-width:720px){.choose-grid{grid-template-columns:1fr}.choice{border-right:1px solid #2a3546;border-bottom:1px solid #2a3546}}
 </style></head>
 <body><a class="skip" href="#contenido">Saltar al contenido</a>
 <div class="hero" id="inicio"><img src="img/12_salida.jpg" alt="Camioneta con los faros encendidos a la salida del taller" fetchpriority="high">
-<header><div class="wrap"><a href="#inicio"><img class="logo" src="img/logo-egida.svg" width="420" height="110" alt="ÉGIDA Ingeniería" loading="lazy"></a><nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="/catalogo/">Catálogo</a><a href="#contacto">Contacto</a></nav></div></header>
+<header><div class="wrap"><a href="#inicio"><img class="logo" src="img/logo-egida.svg" width="420" height="110" alt="ÉGIDA Ingeniería" loading="lazy"></a><nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="/catalogo/">Catálogo</a><a href="/talleres/">Talleres</a><a href="#contacto">Contacto</a></nav></div></header>
 <div class="wrap hero-copy" id="contenido"><p class="tag">Ingeniería para talleres de blindaje</p><h1>Blindaje <span class="gold">Digital</span></h1><p class="intro">Escaneo, impresión 3D y video para que tu taller blinde cualquier modelo más rápido, con acabados que no se notan.</p><div class="actions"><a class="button" href="mailto:contacto@egidaingenieria.com?subject=Blindaje%20Digital">Escríbenos <span aria-hidden="true">↗</span></a><a class="button alt" href="#video">Ver video</a></div></div></div>
-<main><section class="section wrap split"><div><p class="tag">El problema</p><h2>Cada modelo nuevo exige otra plantilla.</h2><p class="bodycopy">Una plantilla que no coincide obliga a repetir el corte. Una calza mal ajustada complica la instalación del vidrio. Y si se rompe un clip al desarmar, la agencia puede tardar semanas en surtirlo mientras la unidad ocupa espacio en tu taller.</p></div><img loading="lazy" src="img/03_chispas.jpg" alt="Chispas durante el trabajo de corte en el taller"></section>
+<main><section class="choose" aria-label="Elige tu tipo de taller"><div class="wrap choose-grid"><a class="choice active" href="#servicios"><small>Talleres de blindaje</small><strong>Blindaje Digital</strong><span>Plantillas, vidrio, vestiduras y expediente con QR</span></a><a class="choice" href="/talleres/"><small>Talleres mecánicos y de hojalatería</small><strong>Refacción al día</strong><span>La pieza que ya no se surte, fabricada a la medida <b aria-hidden="true">→</b></span></a></div></section>
+<section class="section wrap split"><div><p class="tag">El problema</p><h2>Cada modelo nuevo exige otra plantilla.</h2><p class="bodycopy">Una plantilla que no coincide obliga a repetir el corte. Una calza mal ajustada complica la instalación del vidrio. Y si se rompe un clip al desarmar, la agencia puede tardar semanas en surtirlo mientras la unidad ocupa espacio en tu taller.</p></div><img loading="lazy" src="img/03_chispas.jpg" alt="Chispas durante el trabajo de corte en el taller"></section>
 <section class="section navy" id="servicios"><div class="wrap"><p class="tag">Servicios</p><h2>Del escaneo al acabado final.</h2><div class="services">
 <article class="service"><img loading="lazy" src="img/09_plantilla.jpg" alt="Plantilla para reproducir el contorno de una pieza"><h3>Modelo listo en 48 horas</h3><p>Digitalizamos la geometría del auto y te entregamos las plantillas para que tu equipo empiece el corte.</p></article>
 <article class="service"><img loading="lazy" src="img/08_ajuste.jpg" alt="Ajuste de una pieza de vestidura en el auto"><h3>Blindaje invisible</h3><p>Fabricamos piezas con textura y color de fábrica para que el acabado conserve la apariencia original.</p></article>
